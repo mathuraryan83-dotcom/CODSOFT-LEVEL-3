@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fashion Buzz - Premium Ethnic Fashion Store" />
+  <title>Fashion Buzz | Ethnic Fashion Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="cursor-glow"></div>
+
+  <div class="announcement">
+    <div class="announcement-track">
+      <span>✦ Free shipping on orders above ₹999</span>
+      <span>✦ New festive collection is live</span>
+      <span>✦ Extra 10% off on your first order</span>
+      <span>✦ Free shipping on orders above ₹999</span>
+      <span>✦ New festive collection is live</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <a href="#home" class="brand">Fashion Buzz</a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Shop</a>
+      <a href="#story">Our Story</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="nav-icon search-open" aria-label="Search">⌕</button>
+
+      <button class="nav-icon wishlist-open" aria-label="Wishlist">
+        ♡ <span id="wishlist-count">0</span>
+      </button>
+
+      <!-- Proper Login Button -->
+      <button class="nav-icon login-open" aria-label="Login">◉</button>
+
+      <button class="cart-open cart-button" aria-label="Shopping cart">
+        <span>Bag</span>
+        <b id="cart-count">0</b>
+      </button>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-noise"></div>
+
+      <div class="hero-copy reveal">
+        <p class="mini-title">NANDINI'S SIGNATURE COLLECTION</p>
+        <h1>Elegance<br />in <i>every</i> thread.</h1>
+        <p class="hero-description">
+          Thoughtfully crafted ethnic wear for the woman who carries
+          tradition with her own modern grace.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">Explore Collection <span>↗</span></a>
+          <a href="#story" class="text-link">Discover our story <span>→</span></a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>10K+</strong><span>Happy customers</span></div>
+          <div><strong>100%</strong><span>Love in every order</span></div>
+          <div><strong>4.9/5</strong><span>Customer rating</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="sun-shape"></div>
+        <div class="arch arch-one"></div>
+        <div class="arch arch-two"></div>
+
+        <div class="model-card">
+          <div class="model-initial">N</div>
+          <p>Festive<br />Edit '26</p>
+        </div>
+
+        <div class="floating-tag tag-one">Handcrafted<br /><b>with love</b></div>
+        <div class="floating-tag tag-two">✦ <b>Premium</b><br />ethnic wear</div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+      </div>
+
+      <a href="#categories" class="scroll-down">Scroll to explore <span>↓</span></a>
+    </section>
+
+    <section class="categories section-pad" id="categories">
+      <div class="section-top reveal">
+        <div>
+          <p class="mini-title">SHOP BY MOOD</p>
+          <h2>Find your perfect<br /><i>silhouette.</i></h2>
+        </div>
+
+        <p class="section-text">
+          From soft everyday cottons to statement festive pieces, find styles
+          made for every occasion.
+        </p>
+      </div>
+
+      <div class="category-grid">
+        <button class="category-card reveal filter-category" data-category="Kurtis">
+          <span class="category-number">01</span>
+          <span class="category-emoji">❀</span>
+          <h3>Everyday Kurtis</h3>
+          <p>Comfort, beautifully styled</p>
+          <span class="category-arrow">↗</span>
+        </button>
+
+        <button class="category-card featured-category reveal filter-category" data-category="Sets">
+          <span class="category-number">02</span>
+          <span class="category-emoji">✦</span>
+          <h3>Kurta Sets</h3>
+          <p>Effortlessly complete looks</p>
+          <span class="category-arrow">↗</span>
+        </button>
+
+        <button class="category-card reveal filter-category" data-category="Anarkali">
+          <span class="category-number">03</span>
+          <span class="category-emoji">✿</span>
+          <h3>Anarkali Edit</h3>
+          <p>Made for graceful moments</p>
+          <span class="category-arrow">↗</span>
+        </button>
+
+        <button class="category-card reveal filter-category" data-category="Festive">
+          <span class="category-number">04</span>
+          <span class="category-emoji">✧</span>
+          <h3>Festive Wear</h3>
+          <p>Celebrate in style</p>
+          <span class="category-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="products-section section-pad" id="products">
+      <div class="products-header reveal">
+        <div>
+          <p class="mini-title">THE LATEST EDIT</p>
+          <h2>Pieces you'll<br /><i>love to live in.</i></h2>
+        </div>
+
+        <div class="shop-tools">
+          <div class="search-box">
+            <span>⌕</span>
+            <input type="text" id="product-search" placeholder="Search your style..." />
+          </div>
+
+          <select id="category-filter">
+            <option value="All">All Collections</option>
+            <option value="Kurtis">Kurtis</option>
+            <option value="Sets">Kurta Sets</option>
+            <option value="Anarkali">Anarkali</option>
+            <option value="Festive">Festive Wear</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+
+      <button class="load-more" id="load-more">
+        Discover More Pieces <span>↓</span>
+      </button>
+    </section>
+
+    <section class="offer-banner reveal">
+      <div class="offer-content">
+        <p class="mini-title">FIRST ORDER LOVE</p>
+        <h2>Get <i>10% off</i><br />your first purchase.</h2>
+        <p>Use code <b>NANDINI10</b> at checkout.</p>
+        <a href="#products" class="btn btn-light">Start Shopping <span>↗</span></a>
+      </div>
+
+      <div class="offer-art">
+        <div class="offer-circle"></div>
+        <span class="offer-flower">✿</span>
+        <span class="offer-star">✦</span>
+        <div class="offer-letter">N</div>
+      </div>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="story-visual reveal">
+        <div class="story-blob"></div>
+
+        <div class="story-card-main">
+          <span>Since</span>
+          <strong>2026</strong>
+          <small>Jaipur, India</small>
+        </div>
+
+        <div class="story-card-small">Made with<br /><b>heart</b> ♡</div>
+      </div>
+
+      <div class="story-copy reveal">
+        <p class="mini-title">OUR LITTLE STORY</p>
+        <h2>Tradition, tailored<br />for <i>today.</i></h2>
+        <p>
+          Nandini's began with a simple idea: ethnic fashion should feel as
+          comfortable as it looks beautiful. Every piece is selected to help
+          you feel confident, graceful and completely yourself.
+        </p>
+        <a href="#products" class="text-link">Meet the collection <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>✦</span><h3>Premium Fabrics</h3><p>Comfort woven into every piece.</p></div>
+      <div><span>◌</span><h3>Easy Returns</h3><p>Simple returns within 7 days.</p></div>
+      <div><span>♢</span><h3>Secure Payments</h3><p>Shop safely and confidently.</p></div>
+      <div><span>↗</span><h3>Fast Delivery</h3><p>Delivered across India.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div>
+        <a href="#home" class="brand footer-brand">Fashion Buzz</a>
+        <p>Ethnic fashion for everyday beauty and unforgettable celebrations.</p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <a href="#products">Shop All</a>
+        <a href="#categories">Categories</a>
+        <a href="#story">Our Story</a>
+      </div>
+
+      <div>
+        <h4>Customer Care</h4>
+        <a href="#home">Shipping Policy</a>
+        <a href="#home">Returns & Exchange</a>
+        <a href="#home">Contact Us</a>
+      </div>
+
+      <div>
+        <h4>Stay in the loop</h4>
+        <p>New drops, offers & styling notes.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit">→</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Nandini's Fashion Store. Made with dedication.</p>
+      <p>Designed for CodSoft Level 3</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="side-panel cart-panel" id="cart-panel">
+    <div class="panel-head">
+      <h2>Your Bag <span id="cart-title-count">(0)</span></h2>
+      <button class="close-panel">×</button>
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-empty" id="cart-empty">
+      <span>🛍</span>
+      <h3>Your bag is waiting.</h3>
+      <p>Add something beautiful to begin.</p>
+      <button class="btn btn-primary close-panel">Continue Shopping</button>
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cart-total">₹0</strong>
+      </div>
+      <p>Shipping calculated at checkout.</p>
+      <button class="btn btn-primary checkout-open">
+        Proceed to Checkout <span>→</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- WISHLIST DRAWER -->
+  <aside class="side-panel wishlist-panel" id="wishlist-panel">
+    <div class="panel-head">
+      <h2>Your Wishlist <span id="wishlist-title-count">(0)</span></h2>
+      <button class="close-panel">×</button>
+    </div>
+
+    <div class="wishlist-items" id="wishlist-items"></div>
+
+    <div class="cart-empty" id="wishlist-empty">
+      <span>♡</span>
+      <h3>Save your favourites.</h3>
+      <p>Tap the heart on any piece you love.</p>
+    </div>
+  </aside>
+
+  <!-- LOGIN / REGISTER MODAL -->
+  <div class="modal" id="auth-modal">
+    <div class="modal-box auth-box">
+      <button class="modal-close">×</button>
+
+      <p class="mini-title">WELCOME TO NANDINI'S</p>
+      <h2>Made just for <i>you.</i></h2>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login">Login</button>
+        <button class="auth-tab" data-tab="register">Create Account</button>
+      </div>
+
+      <form id="login-form" class="auth-form">
+        <input type="email" placeholder="Email address" required />
+        <input type="password" placeholder="Password" required />
+        <button class="btn btn-primary" type="submit">
+          Login to your account <span>→</span>
+        </button>
+      </form>
+
+      <form id="register-form" class="auth-form hidden">
+        <input type="text" placeholder="Your full name" required />
+        <input type="email" placeholder="Email address" required />
+        <input type="password" placeholder="Create password" required />
+        <button class="btn btn-primary" type="submit">
+          Create my account <span>→</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal" id="checkout-modal">
+    <div class="modal-box checkout-box">
+      <button class="modal-close">×</button>
+
+      <div class="checkout-grid">
+        <div>
+          <p class="mini-title">SECURE CHECKOUT</p>
+          <h2>Almost <i>there.</i></h2>
+
+          <form id="checkout-form" class="checkout-form">
+            <input type="text" placeholder="Full name" required />
+            <input type="tel" placeholder="Mobile number" required />
+            <input type="text" placeholder="Delivery address" required />
+
+            <div class="two-inputs">
+              <input type="text" placeholder="City" required />
+              <input type="text" placeholder="Pincode" required />
+            </div>
+
+            <h3>Choose payment method</h3>
+
+            <label class="payment-option">
+              <input type="radio" name="payment" checked />
+              <span>UPI / Card (Demo)</span>
+            </label>
+
+            <label class="payment-option">
+              <input type="radio" name="payment" />
+              <span>Cash on Delivery</span>
+            </label>
+
+            <button type="submit" class="btn btn-primary">
+              Place Order <span>→</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="checkout-summary">
+          <h3>Order Summary</h3>
+          <div id="checkout-items"></div>
+          <div class="checkout-total">
+            <span>Total</span>
+            <strong id="checkout-total">₹0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal" id="success-modal">
+    <div class="modal-box success-box">
+      <button class="modal-close">×</button>
+
+      <div class="success-icon">✓</div>
+      <p class="mini-title">ORDER CONFIRMED</p>
+      <h2>Your style is<br /><i>on its way!</i></h2>
+      <p>
+        Thank you for shopping with Nandini's. Your order has been placed successfully.
+      </p>
+
+      <button class="btn btn-primary success-close">
+        Continue Shopping <span>→</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
